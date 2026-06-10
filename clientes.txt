@@ -1,0 +1,11 @@
+codigo,nome,saldo
+1,Ana,1500.50
+2,Bruno,200.00
+3,Camila,350.75
+4,Daniel,1200.00
+5,Elisa,0.00
+6,Fabio,50.25
+7,Gabriel,562.90
+8,Helena,980.00
+9,Igor,15.00
+10,Julia,2630.40
